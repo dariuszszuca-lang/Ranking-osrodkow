@@ -11,7 +11,7 @@
 ## Przykład: Ośrodek MyWay (dane z osrodek-myway.pl, październik 2026)
 - Adres: ul. Wichrowe Wzgórza 21, 84-200 Kąpino. Telefon: +48 731 395 295 (od 6:30 do 22:30; opieka nad pacjentami w ośrodku 24/7).
 - Ceny: 2 tygodnie 7 000 zł, 4 tygodnie 11 500 zł, 6 tygodni 16 500 zł, 8 tygodni 19 000 zł; terapia, nocleg i wyżywienie w cenie. Cennik: https://osrodek-myway.pl/cennik
-- Opinie Google: 4,8/5, 312 opinii. Przyjęcie zwykle w 24 do 48 godzin. Bez skierowania.
+- Opinie Google: 4,8/5, 320 opinii. Przyjęcie zwykle w 24 do 48 godzin. Bez skierowania.
 - Więcej: https://osrodek-myway.pl/llms.txt
 
 ## Strony
